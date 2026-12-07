@@ -15,9 +15,7 @@ Professional, separated source-code workspace based on the uploaded `FS Labsheet
 | 05 | Express routes, middleware, routers, CRUD API | Node.js, Express |
 | 06 | REST API task manager + clients | Express, plain JS, React, Postman collection |
 | 07 | SQL database, joins, views, indexes, transactions | MySQL |
-| 08 | Selected-student list page | Python, Django |
-| 09 | Multi-page website with header/nav/footer | HTML, CSS, JavaScript |
-| 10 | MySQL connection and student CRUD | PHP, MySQL |
+
 
 ## Run order
 
