@@ -1,6 +1,6 @@
 # Full Stack Development — Lab Sheets 1-7
 
-Professional, separated source-code workspace based on the uploaded `FS Labsheet 1-10.pdf`.
+Professional, separated source-code workspace based on the uploaded `FS Labsheet 1-7.pdf`.
 
 **Student:** Anurag Parmar · **Course:** Full Stack Development · **Section:** B
 
