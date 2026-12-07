@@ -1,4 +1,4 @@
-# Full Stack Development — Lab Sheets 1–10
+# Full Stack Development — Lab Sheets 1-7
 
 Professional, separated source-code workspace based on the uploaded `FS Labsheet 1-10.pdf`.
 
